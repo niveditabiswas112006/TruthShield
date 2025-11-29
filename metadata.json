@@ -1,0 +1,5 @@
+{
+  "name": "TruthShield",
+  "description": "AI-powered misinformation detection platform providing real-time authenticity checks, confidence scores, and fact-checking sources.",
+  "requestFramePermissions": []
+}
